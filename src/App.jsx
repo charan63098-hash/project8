@@ -11,7 +11,7 @@ export default function App() {
           </h1>
           <div className="text-right">
             <p className="font-semibold">Name: Charan Teja</p>
-            <p>Register No: 23CSE001</p>
+            <p>Register No: 2500031608</p>
             <p>Department: Computer Science</p>
           </div>
         </div>
